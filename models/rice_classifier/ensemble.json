@@ -1,0 +1,11 @@
+{
+  "candidate": "../rice_classifier_candidate/best.pt",
+  "thresholds": {
+    "blast": 0.98,
+    "brown_spot": 0.93,
+    "healthy": 1.1,
+    "leaf_smut": 0.995,
+    "sheath_blight": 0.8,
+    "tungro": 0.97
+  }
+}

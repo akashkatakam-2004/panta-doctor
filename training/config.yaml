@@ -1,0 +1,29 @@
+paths:
+  raw_rice: C:/projects/farmer-v1/data/raw/RiceLeafDiseaseBD/Original images
+  extra_dir: C:/projects/farmer-v1/data/raw/extra
+  processed_dir: C:/projects/farmer-v1/data/processed
+  real_test_dir: C:/projects/farmer-v1/data/real_test
+  model_out: C:/projects/farmer-v1/models/rice_classifier
+  reports_dir: C:/projects/farmer-v1/reports
+class_map:
+  Blast: blast
+  Brown spot: brown_spot
+  Healthy: healthy
+  Leaf smut: leaf_smut
+  Rice Tungro: tungro
+  Sheath blight: sheath_blight
+  Bacterial_Leaf_Blight: bacterial_leaf_blight
+  Hispa: hispa
+  bacterial_leaf_blight: bacterial_leaf_blight
+  hispa: hispa
+train_val_split:
+  val_fraction: 0.2
+  seed: 42
+training:
+  model_name: efficientnet_b3
+  epochs: 3
+  batch_size: 8
+  lr: 0.0003
+  image_size: 224
+  num_workers: 0
+  conf_threshold: 0.6

@@ -1,0 +1,199 @@
+{
+  "blast": {
+    "display_en": "Rice Blast",
+    "display_te": "అగ్గి తెగులు",
+    "advice_en": [
+      "Review recent urea applications with your agriculture officer before adding more nitrogen.",
+      "For the next crop, use disease-free seed and ask about locally tolerant varieties."
+    ],
+    "advice_te": [
+      "మళ్లీ నత్రజని వేసే ముందు ఇప్పటికే వేసిన యూరియా గురించి వ్యవసాయ అధికారితో చర్చించండి.",
+      "వచ్చే పంటకు తెగులు లేని విత్తనం వాడండి. స్థానికంగా తెగులును తట్టుకునే రకాల గురించి అడగండి."
+    ],
+    "chemical_advice_pending_review": [],
+    "expert_reviewed": false,
+    "review_date": null,
+    "approved_by": null,
+    "source": "ICAR–NRRI · Rice visual diagnostic guide",
+    "reference": "https://icar-nrri.in/wp-content/uploads/2023/05/e_book_nuritent.pdf#page=54",
+    "cause_en": "A fungus causes rice blast. Excess nitrogen can make the crop more vulnerable.",
+    "check_en": "Look for spindle-shaped spots with grey centres and brown edges. Check the neck just below the grain head for dark patches.",
+    "cause_te": "అగ్గి తెగులు శిలీంధ్రం వల్ల వస్తుంది. నత్రజని ఎక్కువగా వేస్తే తెగులు వచ్చే ప్రమాదం పెరుగుతుంది.",
+    "check_te": "మధ్యలో బూడిద రంగు, అంచుల్లో గోధుమ రంగు ఉండి రెండు చివర్లూ సన్నగా ఉన్న మచ్చలు చూడండి. కంకి మెడపై నల్ల మచ్చలు ఉన్నాయేమో చూడండి."
+  },
+  "brown_spot": {
+    "display_en": "Brown Spot",
+    "display_te": "ఆకుమచ్చ తెగులు",
+    "advice_en": [
+      "Ask for a soil test and a balanced nutrient plan before changing fertiliser use.",
+      "Choose seed from a disease-free crop for the next planting."
+    ],
+    "advice_te": [
+      "ఎరువులు మార్చే ముందు భూసారం పరీక్ష చేయించి, తగిన పోషకాల గురించి సలహా పొందండి.",
+      "వచ్చే పంటకు తెగులు లేని పంట నుంచి విత్తనం ఎంచుకోండి."
+    ],
+    "chemical_advice_pending_review": [],
+    "expert_reviewed": false,
+    "review_date": null,
+    "approved_by": null,
+    "source": "ICAR–NRRI · Rice visual diagnostic guide",
+    "reference": "https://icar-nrri.in/wp-content/uploads/2023/05/e_book_nuritent.pdf#page=52",
+    "cause_en": "A fungus causes brown spot. Poor nutrient balance can favour it. Potassium deficiency can also produce similar marks.",
+    "check_en": "Check leaves and grain husks for brown spots. Note whether the marks occur mainly on older leaves.",
+    "cause_te": "గోధుమ రంగు మచ్చ తెగులు శిలీంధ్రం వల్ల వస్తుంది. పోషకాల అసమతుల్యత వల్ల ఇది పెరగవచ్చు. పొటాషియం లోపంతో కూడా ఇలాంటి మచ్చలు రావచ్చు.",
+    "check_te": "ఆకులు, గింజల పొట్టుపై గోధుమ రంగు మచ్చలు చూడండి. పాత ఆకులపైనే ఎక్కువగా ఉన్నాయేమో గమనించండి."
+  },
+  "healthy": {
+    "display_en": "Healthy",
+    "display_te": "ఆరోగ్యకరమైన ఆకు",
+    "advice_en": [
+      "If symptoms spread, contact your local agriculture officer."
+    ],
+    "advice_te": [
+      "లక్షణాలు వ్యాపిస్తే వ్యవసాయ అధికారిని సంప్రదించండి."
+    ],
+    "chemical_advice_pending_review": [],
+    "expert_reviewed": false,
+    "review_date": null,
+    "approved_by": null,
+    "source": "",
+    "reference": "",
+    "cause_en": "One photo cannot rule out disease.",
+    "check_en": "Check nearby plants and both sides of the leaf.",
+    "cause_te": "ఒక్క ఫోటోతో తెగులు లేదని చెప్పలేం.",
+    "check_te": "ఆకుకు రెండు వైపులా, పక్క మొక్కలపై పరిశీలించండి."
+  },
+  "leaf_smut": {
+    "display_en": "Leaf Smut",
+    "display_te": "ఆకు మచ్చ తెగులు",
+    "advice_en": [
+      "Ask your KVK to confirm the disease before choosing a treatment."
+    ],
+    "advice_te": [
+      "చికిత్స ఎంచుకునే ముందు కృషి విజ్ఞాన కేంద్రంలో తెగులును నిర్ధారించుకోండి."
+    ],
+    "chemical_advice_pending_review": [],
+    "expert_reviewed": false,
+    "review_date": null,
+    "approved_by": null,
+    "source": "",
+    "reference": "",
+    "cause_en": "The cause needs confirmation. Verified local guidance for leaf smut is pending.",
+    "check_en": "Take a close-up of the marks and a second photo of the whole plant.",
+    "cause_te": "కారణం నిర్ధారించాలి. ఈ తెగులుకు స్థానిక నిపుణుల సలహా ఇంకా అందలేదు.",
+    "check_te": "మచ్చల దగ్గరి ఫోటో, మొత్తం మొక్క ఫోటో తీసుకోండి."
+  },
+  "sheath_blight": {
+    "display_en": "Sheath Blight",
+    "display_te": "పొర తెగులు",
+    "advice_en": [
+      "Photograph the lower sheath and show it to an agriculture officer if patches are spreading.",
+      "Before the next season, ask about summer deep ploughing and varieties suited to your area that tolerate sheath blight."
+    ],
+    "advice_te": [
+      "మచ్చలు వ్యాపిస్తే కింది ఆకు తొడుగు ఫోటో తీసి వ్యవసాయ అధికారికి చూపించండి.",
+      "వచ్చే పంటకు ముందు వేసవిలో లోతుగా దున్నడం, మీ ప్రాంతానికి అనువైన తెగులును తట్టుకునే రకాల గురించి అడగండి."
+    ],
+    "chemical_advice_pending_review": [],
+    "expert_reviewed": false,
+    "review_date": null,
+    "approved_by": null,
+    "source": "ICAR–NRRI · Rice visual diagnostic guide",
+    "reference": "https://icar-nrri.in/wp-content/uploads/2023/05/e_book_nuritent.pdf#page=58",
+    "cause_en": "A fungus causes sheath blight. It can survive in soil as small, hard bodies that can infect the next crop.",
+    "check_en": "Look where the lower leaf wraps around the stem near the waterline. Check for pale patches with brown edges spreading upwards.",
+    "cause_te": "ఆకు తొడుగు తెగులు శిలీంధ్రం వల్ల వస్తుంది. ఇది చిన్న గట్టి గుళికల రూపంలో నేలలో ఉండి వచ్చే పంటకు కూడా సోకవచ్చు.",
+    "check_te": "నీటి మట్టం దగ్గర కాండాన్ని చుట్టిన కింది ఆకు తొడుగుపై గోధుమ అంచులున్న లేత మచ్చలు పైకి వ్యాపిస్తున్నాయేమో చూడండి."
+  },
+  "tungro": {
+    "display_en": "Rice Tungro",
+    "display_te": "టుంగ్రో తెగులు",
+    "advice_en": [
+      "Show an officer both the affected patch and nearby plants. Ask them to check for green leafhoppers and nutrient deficiency.",
+      "Get local advice on managing the insects if tungro is confirmed."
+    ],
+    "advice_te": [
+      "ప్రభావిత మొక్కలను, పక్క మొక్కలను అధికారికి చూపించి పచ్చ దీపపు పురుగులు, పోషక లోపాల కోసం పరిశీలించమని అడగండి.",
+      "టుంగ్రో అని నిర్ధారణ అయితే పురుగుల నియంత్రణకు స్థానిక అధికారిని సంప్రదించండి."
+    ],
+    "chemical_advice_pending_review": [],
+    "expert_reviewed": false,
+    "review_date": null,
+    "approved_by": null,
+    "source": "ICAR–NRRI · Rice visual diagnostic guide",
+    "reference": "https://icar-nrri.in/wp-content/uploads/2023/05/e_book_nuritent.pdf#page=60",
+    "cause_en": "Green leafhoppers spread the viruses that cause tungro. Potassium deficiency can look similar.",
+    "check_en": "Look for patches of short plants with fewer tillers. Leaves may turn yellow, then reddish orange.",
+    "cause_te": "టుంగ్రోకు కారణమయ్యే వైరస్‌లను పచ్చ దీపపు పురుగులు వ్యాప్తి చేస్తాయి. పొటాషియం లోపం కూడా ఇలాగే కనిపించవచ్చు.",
+    "check_te": "పొలంలో అక్కడక్కడా మొక్కలు పొట్టిగా ఉండి పిలకలు తక్కువగా ఉన్నాయేమో చూడండి. ఆకులు పసుపు నుంచి ఎరుపు కలిసిన నారింజ రంగుకు మారవచ్చు.",
+    "vector_reference": "https://icar-nrri.in/wp-content/uploads/2024/07/AAS_July_2024_II_Eng.pdf#page=2"
+  },
+  "bacterial_leaf_blight": {
+    "display_en": "Bacterial Leaf Blight",
+    "display_te": "బాక్టీరియా ఆకు ఎండు తెగులు",
+    "expert_reviewed": false,
+    "source": "ICAR–NRRI · Rice visual diagnostic guide",
+    "reference": "https://icar-nrri.in/wp-content/uploads/2023/05/e_book_nuritent.pdf#page=50",
+    "cause_en": "Bacteria cause this disease. A photo cannot establish how it entered the field.",
+    "cause_te": "బాక్టీరియా వల్ల ఈ తెగులు వస్తుంది. పొలంలోకి ఎలా వచ్చిందో ఫోటోతో చెప్పలేం.",
+    "check_en": "Look for wet-looking marks along the leaf edge starting at the tip. These can become yellow streaks with wavy edges.",
+    "check_te": "ఆకు కొన నుంచి అంచుల వెంబడి నీటితో తడిసినట్లున్న మచ్చలు చూడండి. అవి అలల వంటి అంచులతో పసుపు చారలుగా మారవచ్చు.",
+    "advice_en": [
+      "Ask your agriculture officer to confirm the symptoms and review the balance of nitrogen, phosphorus and potassium."
+    ],
+    "advice_te": [
+      "లక్షణాలు నిర్ధారించి నత్రజని, భాస్వరం, పొటాష్ మోతాదులపై సలహా ఇవ్వమని వ్యవసాయ అధికారిని అడగండి."
+    ]
+  },
+  "hispa": {
+    "display_en": "Rice Hispa",
+    "display_te": "వరి హిస్పా పురుగు",
+    "expert_reviewed": false,
+    "source": "ICAR–NRRI · Rice insect pest guide",
+    "reference": "https://icar-nrri.in/wp-content/uploads/2018/07/6.-Diagnostic-guide-for-rice-insect-pests-and-nematodes.pdf#page=24",
+    "cause_en": "Rice hispa is an insect pest. A leaf photo alone cannot confirm an active infestation.",
+    "cause_te": "వరి హిస్పా ఒక పురుగు. ఒక ఆకు ఫోటోతో పురుగు ఉధృతిని నిర్ధారించలేం.",
+    "check_en": "Photograph both sides of the affected leaf and the whole plant.",
+    "check_te": "ఆకుకు రెండు వైపులా, మొత్తం మొక్కకు ఫోటోలు తీయండి.",
+    "advice_en": [
+      "Show the photos to your KVK before choosing a treatment."
+    ],
+    "advice_te": [
+      "చికిత్స ఎంచుకునే ముందు ఫోటోలను కృషి విజ్ఞాన కేంద్రంలో చూపించండి."
+    ]
+  },
+  "leaf_scald": {
+    "display_en": "Leaf Scald",
+    "display_te": "ఆకు మాడు తెగులు",
+    "expert_reviewed": false,
+    "source": "",
+    "reference": "",
+    "cause_en": "The photo alone cannot establish the cause. Local guidance is awaiting review.",
+    "cause_te": "ఫోటోతో మాత్రమే కారణం నిర్ధారించలేం. స్థానిక నిపుణుల సలహా ఇంకా అందలేదు.",
+    "check_en": "Photograph both sides of the affected leaf and the whole plant.",
+    "check_te": "ఆకుకు రెండు వైపులా, మొత్తం మొక్కకు ఫోటోలు తీయండి.",
+    "advice_en": [
+      "Show the photos to your KVK before choosing a treatment."
+    ],
+    "advice_te": [
+      "చికిత్స ఎంచుకునే ముందు ఫోటోలను కృషి విజ్ఞాన కేంద్రంలో చూపించండి."
+    ]
+  },
+  "narrow_brown_leaf_spot": {
+    "display_en": "Narrow Brown Leaf Spot",
+    "display_te": "సన్నని గోధుమ రంగు ఆకు మచ్చలు",
+    "expert_reviewed": false,
+    "source": "",
+    "reference": "",
+    "cause_en": "The photo alone cannot establish the cause. Local guidance is awaiting review.",
+    "cause_te": "ఫోటోతో మాత్రమే కారణం నిర్ధారించలేం. స్థానిక నిపుణుల సలహా ఇంకా అందలేదు.",
+    "check_en": "Photograph both sides of the affected leaf and the whole plant.",
+    "check_te": "ఆకుకు రెండు వైపులా, మొత్తం మొక్కకు ఫోటోలు తీయండి.",
+    "advice_en": [
+      "Show the photos to your KVK before choosing a treatment."
+    ],
+    "advice_te": [
+      "చికిత్స ఎంచుకునే ముందు ఫోటోలను కృషి విజ్ఞాన కేంద్రంలో చూపించండి."
+    ]
+  }
+}

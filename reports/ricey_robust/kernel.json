@@ -1,0 +1,146 @@
+{
+  "dev": {
+    "total": 250,
+    "correct": 206,
+    "known_correct": 128,
+    "false_healthy": 0,
+    "per_class": {
+      "bacterial_leaf_blight": [
+        18,
+        27
+      ],
+      "blast": [
+        33,
+        46
+      ],
+      "brown_spot": [
+        33,
+        38
+      ],
+      "healthy": [
+        23,
+        23
+      ],
+      "hispa": [
+        25,
+        32
+      ],
+      "leaf_scald": [
+        22,
+        25
+      ],
+      "leaf_smut": [
+        0,
+        0
+      ],
+      "narrow_brown_leaf_spot": [
+        13,
+        18
+      ],
+      "sheath_blight": [
+        39,
+        41
+      ],
+      "tungro": [
+        0,
+        0
+      ]
+    }
+  },
+  "test": {
+    "total": 251,
+    "correct": 194,
+    "known_correct": 123,
+    "false_healthy": 5,
+    "per_class": {
+      "bacterial_leaf_blight": [
+        14,
+        27
+      ],
+      "blast": [
+        31,
+        45
+      ],
+      "brown_spot": [
+        34,
+        39
+      ],
+      "healthy": [
+        23,
+        23
+      ],
+      "hispa": [
+        28,
+        32
+      ],
+      "leaf_scald": [
+        19,
+        28
+      ],
+      "leaf_smut": [
+        0,
+        0
+      ],
+      "narrow_brown_leaf_spot": [
+        10,
+        17
+      ],
+      "sheath_blight": [
+        35,
+        40
+      ],
+      "tungro": [
+        0,
+        0
+      ]
+    }
+  },
+  "internal": {
+    "total": 1943,
+    "correct": 1723,
+    "known_correct": 1723,
+    "false_healthy": 20,
+    "per_class": {
+      "bacterial_leaf_blight": [
+        0,
+        0
+      ],
+      "blast": [
+        224,
+        264
+      ],
+      "brown_spot": [
+        362,
+        435
+      ],
+      "healthy": [
+        301,
+        314
+      ],
+      "hispa": [
+        0,
+        0
+      ],
+      "leaf_scald": [
+        0,
+        0
+      ],
+      "leaf_smut": [
+        117,
+        144
+      ],
+      "narrow_brown_leaf_spot": [
+        0,
+        0
+      ],
+      "sheath_blight": [
+        322,
+        338
+      ],
+      "tungro": [
+        397,
+        448
+      ]
+    }
+  }
+}

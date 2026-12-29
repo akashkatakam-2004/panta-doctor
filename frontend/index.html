@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="te">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Panta Doctor</title>
+  <link rel="icon" href="/leaf.svg" />
+  <link rel="stylesheet" href="/style.css?v=signs-1" />
+</head>
+<body>
+
+  <div id="langChooser" class="overlay hidden">
+    <div class="card chooser-card">
+      <h2 data-i18n="langChooseTitle"></h2>
+      <button id="btnChooseTe" class="btn btn-primary btn-huge" type="button"></button>
+      <button id="btnChooseEn" class="btn btn-secondary" type="button"></button>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/" aria-label="Panta Doctor home">
+        <span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M11 30C12 18 19 10 31 7c0 12-6 21-18 24M10 33c3-9 9-15 17-20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M14 26c-5-3-7-8-7-14 6 2 9 5 11 10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+        <span><strong>Panta Doctor</strong><small data-i18n="workspaceLabel"></small></span>
+      </a>
+      <nav class="main-nav" aria-label="Workspace navigation">
+        <button class="nav-link active" id="navScan" data-i18n="navScan"></button>
+        <button class="nav-link" id="navWeather" data-i18n="navWeather"></button>
+        <button class="nav-link" id="navGuide" data-i18n="navGuide"></button>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button id="btnLangTe" class="lang-btn" type="button"></button>
+        <button id="btnLangEn" class="lang-btn" type="button"></button>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <section id="view-home" class="screen hidden">
+      <div class="hero">
+        <div class="hero-photo" role="img" aria-label="Green paddy fields in Andhra Pradesh"></div>
+        <div class="hero-content">
+          <div class="hero-eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow"></span></div>
+          <h1 data-i18n="heroTitle"></h1>
+          <p data-i18n="heroDescription"></p>
+        </div>
+        <span class="photo-credit">Photo · <a href="https://commons.wikimedia.org/wiki/File:Green_Paddy_Field_in_Andhra_Pradesh.jpg" target="_blank" rel="noreferrer">Saishna96</a> / <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a></span>
+      </div>
+      <div class="workspace-grid">
+        <section class="panel scan-panel" id="scanPanel">
+          <div class="section-kicker"><span class="kicker-dot"></span><span data-i18n="scanKicker"></span></div>
+          <h2 data-i18n="scanTitle"></h2>
+          <p class="panel-description" data-i18n="scanDescription"></p>
+          <div class="upload-zone" id="dropZone">
+            <div class="upload-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 10h6l3-4h5l3 4h5v16H5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="16" cy="18" r="5" fill="none" stroke="currentColor" stroke-width="2"/></svg></div>
+            <h3 data-i18n="uploadTitle"></h3>
+            <p data-i18n="uploadHint"></p>
+            <input id="cameraInput" type="file" accept="image/*" capture="environment" hidden />
+            <input id="galleryInput" type="file" accept="image/*" hidden />
+            <div class="upload-actions">
+              <button id="btnCamera" class="btn btn-primary" type="button"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h5l2-3h4l2 3h5v13H3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="2"/></svg><span data-i18n="take"></span></button>
+              <button id="btnGallery" class="btn btn-secondary" type="button"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 17 5-5 4 4 3-3 5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg><span data-i18n="choose"></span></button>
+            </div>
+            <small data-i18n="fileHint"></small>
+          </div>
+          <label class="experimental-option" id="experimentalOption" hidden>
+            <input type="checkbox" id="experimentalMode" checked />
+            <span>Show closest class matches · దగ్గరి పోలికలను చూపించు</span>
+          </label>
+          <div class="scan-footer">
+            <span class="status-pill"><span class="kicker-dot"></span><span data-i18n="riceAvailable"></span></span>
+            <button id="btnMic" class="text-button hidden" type="button" data-i18n="voice"></button>
+          </div>
+          <p id="micStatus" class="hint" aria-live="polite"></p>
+        </section>
+        <aside class="side-stack">
+          <section class="panel weather-card" id="weatherPanel">
+            <div class="side-heading"><span class="side-icon weather-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 2v4m0 20v4M2 16h4m20 0h4M6 6l3 3m14 14 3 3M6 26l3-3M23 9l3-3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><div><div class="section-kicker" data-i18n="weatherKicker"></div><h2 data-i18n="weatherTitle"></h2></div></div>
+            <p class="panel-description" data-i18n="weatherDescription"></p><p class="location-note" data-i18n="gpsPrivacy"></p>
+            <button id="btnWeatherGeo" class="btn btn-secondary" type="button" data-i18n="myLocationWeather"></button>
+            <details class="manual-weather"><summary data-i18n="manualLocation"></summary><div class="manual-grid">
+              <button id="btnWeatherKphb" class="btn btn-secondary" type="button">KPHB · Hyderabad</button>
+              <button id="btnWeatherKrishna" class="btn btn-secondary" type="button" data-i18n="krishnaDistrict"></button>
+              <input id="latInput" type="number" step="0.01" inputmode="decimal" data-i18n-placeholder="latPlaceholder" aria-label="Latitude"/>
+              <input id="lonInput" type="number" step="0.01" inputmode="decimal" data-i18n-placeholder="lonPlaceholder" aria-label="Longitude"/>
+              <button id="btnWeatherManual" class="btn btn-secondary" type="button" data-i18n="check"></button>
+            </div></details>
+            <p id="weatherLocation" class="weather-location" hidden></p><div id="weatherBox" class="weather-box" aria-live="polite"></div><div id="rainForecast" class="rain-forecast" hidden></div><div id="weatherAttribution" class="attribution"></div>
+          </section>
+          <section class="panel guide-card" id="guidePanel">
+            <div class="section-kicker"><span class="kicker-dot"></span><span data-i18n="guideKicker"></span></div>
+            <h2 data-i18n="guideTitle"></h2>
+            <ol class="guide-list"><li data-i18n="guideClose"></li><li data-i18n="guideSharp"></li><li data-i18n="guideDaylight"></li></ol>
+          </section>
+        </aside>
+      </div>
+    </section>
+
+    <section id="view-preview" class="screen hidden">
+      <h2 class="screen-title" data-i18n="previewTitle"></h2>
+      <div class="preview-wrap"><img id="previewImg" alt="" /></div>
+      <p class="hint" data-i18n="previewHint"></p>
+      <button id="btnUsePhoto" class="btn btn-primary btn-huge" type="button">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+        <span data-i18n="usePhoto"></span>
+      </button>
+      <button id="btnRetake" class="btn btn-secondary" type="button">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0114-5l2-2v6h-6l2-2a6 6 0 10-12 5" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+        <span data-i18n="retake"></span>
+      </button>
+    </section>
+
+    <section id="view-loading" class="screen hidden">
+      <div class="loading-box">
+        <div id="loadingSpinner" class="spinner"></div>
+        <h2 id="loadingTitle"></h2>
+        <p id="loadingMsg" class="hint"></p>
+        <div id="networkRetryBox" class="stack hidden">
+          <button id="btnRetryPredict" class="btn btn-primary" type="button">
+            <span data-i18n="retry"></span>
+          </button>
+          <button id="btnBackHomeFromError" class="btn btn-secondary" type="button">
+            <span data-i18n="home"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-result" class="screen hidden">
+      <div class="card result-card">
+        <div class="scan-summary">
+        <img id="scannedLeaf" alt="" />
+        <div><div id="resultBanner" class="result-banner"></div>
+        <h2 id="resultHeadline" class="result-headline"></h2>
+        <p id="resultSub" class="result-sub"></p>
+        <p id="resultConfidence" class="status-pill"></p>
+        </div></div>
+        <div id="modelGuidance" class="advice-section"></div>
+
+        <div id="whatToCheckSection" class="advice-section hidden">
+          <h3 data-i18n="whatToCheckTitle"></h3>
+          <ul class="advice-list">
+            <li data-i18n="checkItem1"></li>
+            <li data-i18n="checkItem2"></li>
+            <li data-i18n="checkItem3"></li>
+          </ul>
+        </div>
+
+        <div id="safeStepsSection" class="advice-section hidden">
+          <h3 data-i18n="safeStepsTitle"></h3>
+          <ul class="advice-list">
+            <li data-i18n="safeStep1"></li>
+            <li data-i18n="safeStep2"></li>
+            <li data-i18n="safeStep3"></li>
+          </ul>
+        </div>
+
+        <div id="retakeGuide" class="advice-section hidden">
+          <h3 data-i18n="retakeGuideTitle"></h3>
+          <ul class="advice-list">
+            <li data-i18n="guideClose"></li>
+            <li data-i18n="guideSharp"></li>
+            <li data-i18n="guideDaylight"></li>
+          </ul>
+        </div>
+
+        <div id="kvkWarning" class="kvk-warning hidden">
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3L2 20h20L12 3zm0 5v6m0 3v1" stroke="#6d4c00" stroke-width="2" fill="none"/></svg>
+          <span data-i18n="kvkReminder"></span>
+        </div>
+
+        <button id="btnListen" class="btn btn-listen" type="button">
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6l-5 4H4z" stroke="currentColor" stroke-width="2" fill="none"/><path d="M16 9a5 5 0 010 6" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          <span id="btnListenLabel" data-i18n="listen"></span>
+        </button>
+        <p id="voiceNotice" class="voice-notice hidden"></p>
+
+        <div class="stack result-actions">
+          <button id="btnResultRetake" class="btn btn-primary" type="button">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h4l2-2h4l2 2h4v12H4V7zm8 3a4 4 0 100 8 4 4 0 000-8z" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+            <span data-i18n="retakePhoto"></span>
+          </button>
+          <button id="btnResultHome" class="btn btn-secondary" type="button">
+            <span data-i18n="home"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-note"><span id="attributionFooter"></span><span data-i18n="workspaceLabel"></span></footer>
+  <script src="/i18n.js?v=signs-1"></script>
+  <script src="/ui-copy.js?v=signs-1"></script>
+  <script src="/app.js?v=signs-1"></script>
+</body>
+</html>
+

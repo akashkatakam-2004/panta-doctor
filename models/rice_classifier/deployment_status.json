@@ -1,0 +1,5 @@
+{
+  "diagnoses_enabled": false,
+  "reason": "External RiceyLeafDisease evaluation found 17.28% accuracy among accepted predictions on supported classes and 197 accepted unsupported images.",
+  "report": "reports/ricey_external/summary.json"
+}

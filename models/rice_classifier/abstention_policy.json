@@ -1,0 +1,8 @@
+{
+  "healthy": 0.999,
+  "blast": 0.99,
+  "brown_spot": 0.99,
+  "leaf_smut": 0.999,
+  "sheath_blight": 0.9,
+  "tungro": 0.999
+}

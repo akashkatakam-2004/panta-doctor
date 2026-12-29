@@ -1,0 +1,18 @@
+{
+  "candidate": {
+    "n": 147,
+    "review": 126,
+    "top_three": 140,
+    "top_one": 123,
+    "wrong_suggestions": 0,
+    "experimental": 21
+  },
+  "rejector": {
+    "n": 104,
+    "review": 103,
+    "top_three": 99,
+    "top_one": 70,
+    "wrong_suggestions": 0,
+    "non_rice": 1
+  }
+}

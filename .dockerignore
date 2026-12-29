@@ -1,0 +1,15 @@
+.git
+data/raw
+data/processed
+data/real_test
+data/external
+data/demo_test
+work
+reports
+tmp
+*.zip
+.env*
+**/__pycache__
+models/**/*.h5
+models/**/*.joblib
+models/rice_classifier_ricey_candidate

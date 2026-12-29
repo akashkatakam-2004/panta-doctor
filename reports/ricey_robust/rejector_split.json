@@ -1,0 +1,2812 @@
+{
+  "train": [
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (164).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (37).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (85).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (42).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (172).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (157).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (171).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (96).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (14).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (163).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (74).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (19).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (111).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (84).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (79).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (129).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (106).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (82).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (77).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (1).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (2).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (108).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (117).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (28).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (178).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (174).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (147).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (112).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (113).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (114).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (60).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (65).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (59).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (151).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (145).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (71).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (72).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (15).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (63).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (64).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (57).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (31).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (81).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (104).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (4).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (5).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (17).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (67).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (143).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (58).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (18).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (51).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (50).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (144).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (160).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (35).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (91).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (92).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (93).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (94).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (138).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (175).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (10).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (11).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (149).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (134).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (115).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (162).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (80).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (6).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (139).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (52).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (9).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (120).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (125).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (98).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (128).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (176).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (23).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (100).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (99).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (3).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (146).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (140).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (40).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (179).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (169).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (165).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (150).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (24).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (25).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (148).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (27).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (78).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (123).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (13).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (73).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (89).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (90).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (87).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (88).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (95).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (142).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (136).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (54).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (55).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (26).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (127).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (124).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (30).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (158).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (44).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (43).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (131).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (132).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (133).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (69).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (33).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (97).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (12).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (45).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (7).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (83).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (53).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (48).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (103).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (62).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (132).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (185).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (196).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (168).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (174).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (32).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (148).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (191).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (25).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (36).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (51).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (3).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (5).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (129).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (149).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (173).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (190).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (79).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (210).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (93).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (146).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (187).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (183).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (42).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (189).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (70).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (80).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (81).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (159).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (123).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (200).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (43).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (167).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (111).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (112).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (113).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (114).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (115).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (116).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (117).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (142).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (203).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (19).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (96).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (211).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (15).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (102).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (103).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (104).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (106).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (147).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (175).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (33).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (150).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (91).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (92).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (57).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (77).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (145).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (172).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (110).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (151).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (169).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (52).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (107).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (108).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (109).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (53).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (16).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (206).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (72).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (134).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (94).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (105).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (88).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (89).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (90).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (182).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (44).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (197).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (193).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (130).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (48).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (138).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (12).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (73).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (1).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (100).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (101).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (2).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (99).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (157).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (28).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (65).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (54).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (71).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (68).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (184).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (194).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (56).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (20).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (178).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (170).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (66).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (208).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (59).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (27).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (49).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (199).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (204).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (55).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (82).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (38).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (195).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (17).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (202).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (30).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (171).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (152).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (131).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (176).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (47).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (58).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (124).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (125).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (201).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (74).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (75).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (76).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (24).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (63).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (207).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (156).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (158).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (31).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (40).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (34).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (192).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (21).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (60).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (26).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (180).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (213).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (214).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (50).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (161).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (141).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (133).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (198).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (140).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (170).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (181).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (157).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (30).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (41).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (80).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (25).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (9).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (91).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (3).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (174).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (78).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (48).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (153).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (139).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (147).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (148).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (66).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (115).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (116).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (117).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (118).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (119).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (120).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (121).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (122).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (13).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (14).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (169).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (151).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (145).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (63).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (64).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (65).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (180).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (158).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (1).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (52).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (167).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (168).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (53).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (54).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (130).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (141).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (17).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (152).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (32).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (111).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (112).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (96).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (46).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (36).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (98).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (189).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (156).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (6).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (62).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (59).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (150).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (106).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (79).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (28).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (69).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (70).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (71).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (103).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (104).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (105).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (187).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (185).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (16).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (40).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (166).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (175).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (101).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (102).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (176).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (177).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (178).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (124).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (179).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (8).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (186).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (171).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (172).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (83).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (84).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (90).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (92).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (131).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (73).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (162).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (142).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (68).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (39).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (82).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (18).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (138).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (133).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (37).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (94).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (10).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (11).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (154).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (85).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (86).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (97).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (44).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (100).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (135).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (89).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (26).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (21).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (43).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (95).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (127).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (159).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (58).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (129).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (24).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (107).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (31).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (182).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (143).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (146).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (22).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (60).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (123).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (42).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (29).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (164).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (12).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (5).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (74).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (75).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (76).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (102).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (56).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (28).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (66).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (7).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (115).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (116).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (98).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (64).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (90).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (40).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (9).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (45).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (10).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (37).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (22).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (105).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (111).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (69).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (117).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (99).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (76).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (16).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (65).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (36).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (82).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (96).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (71).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (38).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (24).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (89).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (100).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (110).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (41).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (86).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (88).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (51).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (15).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (11).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (4).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (80).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (43).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (107).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (101).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (92).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (34).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (57).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (53).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (91).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (12).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (47).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (63).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (31).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (81).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (48).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (55).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (72).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (50).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (97).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (85).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (13).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (46).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (94).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (19).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (93).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (29).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (42).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (62).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (67).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (104).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (26).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (14).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (18).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (70).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (5).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (1).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (61).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (21).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (58).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (8).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (33).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (52).jpg",
+      "label": "narrow_brown_leaf_spot"
+    }
+  ],
+  "dev": [
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (173).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (86).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (121).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (56).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (126).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (110).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (41).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (118).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (170).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (116).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (177).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (102).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (61).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (62).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (107).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (119).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (180).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (39).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (36).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (20).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (154).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (101).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (21).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (22).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (141).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (159).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (32).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (11).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (9).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (179).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (205).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (22).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (13).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (86).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (84).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (85).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (144).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (61).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (67).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (39).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (162).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (188).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (10).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (23).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (127).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (166).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (155).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (122).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (7).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (8).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (14).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (143).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (212).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (78).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (18).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (45).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (46).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (64).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (87).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (55).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (108).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (109).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (110).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (4).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (165).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (87).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (88).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (149).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (50).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (137).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (136).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (67).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (56).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (57).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (128).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (173).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (134).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (33).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (23).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (72).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (132).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (20).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (77).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (99).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (113).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (44).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (84).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (103).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (32).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (108).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (20).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (68).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (87).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (6).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (60).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (83).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (78).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (114).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (17).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (49).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (112).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (79).jpg",
+      "label": "narrow_brown_leaf_spot"
+    }
+  ],
+  "test": [
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (152).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (29).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (76).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (8).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (130).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (16).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (34).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (166).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (167).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (168).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (105).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (109).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (153).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (49).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (155).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (156).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (161).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (137).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (135).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (47).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (66).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (70).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (68).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (122).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (75).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (38).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Bacterial Leaf Blight\\Bacterial_leaf_Blight  (46).jpg",
+      "label": "bacterial_leaf_blight"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (209).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (136).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (137).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (154).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (177).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (181).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (215).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (4).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (164).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (135).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (153).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (29).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (165).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (97).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (98).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (126).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (69).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (128).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (118).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (119).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (120).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (121).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (6).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (160).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (41).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (186).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (83).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (163).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (37).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (139).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (35).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Rice Hispa\\Rice_hispa  (95).jpg",
+      "label": "hispa"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (184).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (140).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (49).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (34).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (155).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (125).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (188).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (38).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (47).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (7).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (93).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (2).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (163).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (19).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (35).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (51).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (161).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (126).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (183).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (113).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (114).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (27).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (61).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (160).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (45).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (144).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (81).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Leaf scald\\Leaf_scald  (15).jpg",
+      "label": "leaf_scald"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (23).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (95).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (25).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (106).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (73).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (74).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (75).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (54).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (39).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (27).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (2).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (109).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (35).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (30).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (3).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (77).jpg",
+      "label": "narrow_brown_leaf_spot"
+    },
+    {
+      "path": "data\\external\\RiceyLeafDisease\\Original\\Original Images\\Narrow Brown Leaf Spot\\Narrow_brown_leaf_spot  (59).jpg",
+      "label": "narrow_brown_leaf_spot"
+    }
+  ]
+}
